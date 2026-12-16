@@ -1,0 +1,11 @@
+# Fichiers générés / temporaires
+__pycache__/
+*.pyc
+work/checkpoints/
+work/logs/
+work/viz.log
+.ipynb_checkpoints/
+.ivy2/
+# Données et volumes (ne pas déposer)
+data/
+*.zip
